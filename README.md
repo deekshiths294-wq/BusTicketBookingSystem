@@ -36,3 +36,7 @@ A Windows-based Bus Ticket Booking System developed using **VB.NET (Windows Form
 
 ## 👨‍💻 Author
 **Deekshith D Shetty**
+## 👨‍💻 Author
+
+**Deekshith D Shetty**
+GitHub: https://github.com/deekshiths294-wq
