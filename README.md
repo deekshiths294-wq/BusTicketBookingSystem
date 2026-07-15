@@ -1,6 +1,6 @@
 # 🚌 Online Bus Ticket Booking System
 
-A Windows-based Bus Ticket Booking System developed using **VB.NET (Windows Forms)** and **Microsoft Access**. The system allows users to register, search available buses, book seats, and view booking details. It also provides an admin panel to manage buses, routes, bookings, reports, and user feedback.
+A Windows-based Bus Ticket Booking System developed using **VB.NET (Windows Forms)** and **Microsoft Access**. The system allows users to register, search available buses, book seats. It also provides an admin panel to manage buses, routes, bookings, reports, and user feedback.
 
 ## ✨ Features
 - 👤 User Registration & Login
